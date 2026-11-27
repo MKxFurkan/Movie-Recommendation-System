@@ -3,4 +3,5 @@ pandas
 scikit-learn
 nltk
 joblib
-streamlit
+streamlit>=1.67
+requests

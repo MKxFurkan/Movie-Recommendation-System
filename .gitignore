@@ -1,7 +1,17 @@
+# # Virtual environments
 venv/
 .venv/
+
+# Python
 __pycache__/
+*.py[cod]
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Secrets
+.streamlit/secrets.toml
 .env
+
+# Dataset files
 data/*.csv
-artifacts/*.pkl
